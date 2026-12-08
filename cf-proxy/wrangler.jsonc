@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "qwen4-modal-proxy",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "vars": {
+    "MODAL_ORIGIN": "https://shiva123vanja--qwen4-server-qwen4server-serve.us-east.modal.run"
+  }
+}

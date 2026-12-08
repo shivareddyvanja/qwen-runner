@@ -1,0 +1,20 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.modal.toml
+
+# Cloudflare / Node
+.wrangler/
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs & OS
+*.log
+.DS_Store
